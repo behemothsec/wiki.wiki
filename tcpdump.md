@@ -1,12 +1,12 @@
 tcpdump is a fantastic tool for obtaining vision on what is going on in a network or particularly what is being transmitted between hosts.
 
-USAGE FOR CAPTURING:
+**USAGE FOR CAPTURING:**
 
 tcpdump -i eth0 -w attackpcap
 
 -Will capture all data transmitted to and from the eth0 interface and write to a pcap file labeled "attackpcap" for review.
 
-USAGE FOR READING:
+**USAGE FOR READING:**
 
 tcpdump -r xss.pcap -nnttttA | more
 
