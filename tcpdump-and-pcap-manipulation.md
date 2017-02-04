@@ -27,3 +27,4 @@ tcprewrite --dstipmap=a.a.a.a/32:c.c.c.c/32 --infile=file1_temp.pcap --outfile=f
 
 The above is the syntax for doing a single ip change in a .pcap file. 
 
+Useful Link = http://tcpreplay.synfin.net/wiki/tcprewrite
