@@ -24,6 +24,6 @@ Add following lines to apache.conf:
 
 	ServerTokens Full
 
-	SecServerSignature "whatever" --(you can alter the web server tech here...instead of "Apache 2.3" or "nginx"
+	SecServerSignature "whatever" --(you can alter the web server tech here...instead of "Apache/2.4.7" or "nginx"
 	
  service apache2 restart.
