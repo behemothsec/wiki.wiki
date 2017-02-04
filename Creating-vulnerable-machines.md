@@ -4,17 +4,26 @@ So far I've had good success with grabbing 14.04 Ubuntu LAMP servers and manipul
 
 **Http Header Manipulation**
 
-Use a2enmod to enable mod_header module.
+**Use a2enmod to enable mod_header module**
+
 a2enmod headers
+
 Edit apache2.conf
+
 Header set X-Powered-By "whatever"
 
-Download mod_security
+**Download mod_security**
+
 apt-get install libapache2-modsecurity
+
 Edit /etc/modsecurity/modsecurity.conf
+
 Comment everything out except for SecRuleEngine on (first line)
+
 Add following lines to apache.conf:
+
 	ServerTokens Full
+
 	SecServerSignature "whatever" --(you can alter the web server tech here...instead of "Apache 2.3" or "nginx"
 	
  service apache2 restart.
