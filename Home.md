@@ -6,3 +6,13 @@ Basically I needed a place to just dump everything I know / have discovered as t
 
 # LINUX
 [Linux Log Analysis](https://github.com/behemothsec/wiki/wiki/Linux-Log-Analysis)
+
+# WINDOWS
+
+# NETWORKING
+[Tunnels](https://github.com/behemothsec/wiki/wiki/Creating-and-exploiting-with-Tunnels)
+[Tcpdump/PCAP](https://github.com/behemothsec/wiki/wiki/tcpdump-and-pcap-manipulation)
+[Port Scan Information / Network Enumeration](https://github.com/behemothsec/wiki/wiki/Network-Port-Scan-and-Post-Exploitation-Enumeration)
+
+# PENTESTING LAB AND TESTING
+[Vulnerabil Webservers](https://github.com/behemothsec/wiki/wiki/Deploying-Vulnerable-Webservers)
