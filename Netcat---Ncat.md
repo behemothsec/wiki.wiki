@@ -20,7 +20,7 @@ Netcat Bind Shell
  nc -nv 10.0.0.22 4444 (on attacker box)
 
 
-# NETCAT FOR SCANNING PURPOSES
+# Netcat For Scanning Purposes
 
  nc 192.168.1.203 80 GET HTTP 1/1 (FOR WEB SERVICES)
 
