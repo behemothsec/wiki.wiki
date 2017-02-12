@@ -23,6 +23,10 @@ Netcat Bind Shell
 # Netcat For Scanning Purposes
 
  nc 192.168.1.203 80 GET HTTP 1/1 (FOR WEB SERVICES)
+ 
+ Port Scanning with nc
+
+ nc -v -z -n -w 1 192.168.1.2 1-6000
 
 # ncat (has encryption capabilities)
 
