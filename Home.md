@@ -16,7 +16,7 @@ Basically I needed a place to just dump everything I know / have discovered as t
 
 [Port Scan Information / Network Enumeration](https://github.com/behemothsec/wiki/wiki/Network-Port-Scan-and-Post-Exploitation-Enumeration)
 
-# PENTESTING LAB AND TESTING
+# PENTESTING LAB DEVELOPMENT
 [Vulnerable Webservers](https://github.com/behemothsec/wiki/wiki/Deploying-Vulnerable-Webservers)
 
 # PENTESTING TOOL USAGE
