@@ -21,8 +21,9 @@ Netcat Bind Shell
 
 
 # Netcat For Scanning Purposes
-
- nc 192.168.1.203 80 GET HTTP 1/1 (FOR WEB SERVICES)
+ Web banner grabbing
+ 
+ nc 192.168.1.203 80 GET HTTP 1/1
  
  Port Scanning with nc
 
